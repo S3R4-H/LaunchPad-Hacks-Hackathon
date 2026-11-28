@@ -1,0 +1,716 @@
+[
+  {
+    "class_id": 0,
+    "kaggle_id": "1",
+    "common_name": "pink primrose",
+    "display_name": "Pink Primrose",
+    "scientific_name": "Oenothera speciosa"
+  },
+  {
+    "class_id": 1,
+    "kaggle_id": "2",
+    "common_name": "hard-leaved pocket orchid",
+    "display_name": "Hard-Leaved Pocket Orchid",
+    "scientific_name": "Paphiopedilum micranthum"
+  },
+  {
+    "class_id": 2,
+    "kaggle_id": "3",
+    "common_name": "canterbury bells",
+    "display_name": "Canterbury Bells",
+    "scientific_name": "Campanula medium"
+  },
+  {
+    "class_id": 3,
+    "kaggle_id": "4",
+    "common_name": "sweet pea",
+    "display_name": "Sweet Pea",
+    "scientific_name": "Lathyrus odoratus"
+  },
+  {
+    "class_id": 4,
+    "kaggle_id": "5",
+    "common_name": "english marigold",
+    "display_name": "English Marigold",
+    "scientific_name": "Calendula officinalis"
+  },
+  {
+    "class_id": 5,
+    "kaggle_id": "6",
+    "common_name": "tiger lily",
+    "display_name": "Tiger Lily",
+    "scientific_name": "Lilium lancifolium"
+  },
+  {
+    "class_id": 6,
+    "kaggle_id": "7",
+    "common_name": "moon orchid",
+    "display_name": "Moon Orchid",
+    "scientific_name": "Phalaenopsis amabilis"
+  },
+  {
+    "class_id": 7,
+    "kaggle_id": "8",
+    "common_name": "bird of paradise",
+    "display_name": "Bird Of Paradise",
+    "scientific_name": "Strelitzia reginae"
+  },
+  {
+    "class_id": 8,
+    "kaggle_id": "9",
+    "common_name": "monkshood",
+    "display_name": "Monkshood",
+    "scientific_name": "Aconitum napellus"
+  },
+  {
+    "class_id": 9,
+    "kaggle_id": "10",
+    "common_name": "globe thistle",
+    "display_name": "Globe Thistle",
+    "scientific_name": "Echinops ritro"
+  },
+  {
+    "class_id": 10,
+    "kaggle_id": "11",
+    "common_name": "snapdragon",
+    "display_name": "Snapdragon",
+    "scientific_name": "Antirrhinum majus"
+  },
+  {
+    "class_id": 11,
+    "kaggle_id": "12",
+    "common_name": "colt's foot",
+    "display_name": "Colt'S Foot",
+    "scientific_name": "Tussilago farfara"
+  },
+  {
+    "class_id": 12,
+    "kaggle_id": "13",
+    "common_name": "king protea",
+    "display_name": "King Protea",
+    "scientific_name": "Protea cynaroides"
+  },
+  {
+    "class_id": 13,
+    "kaggle_id": "14",
+    "common_name": "spear thistle",
+    "display_name": "Spear Thistle",
+    "scientific_name": "Cirsium vulgare"
+  },
+  {
+    "class_id": 14,
+    "kaggle_id": "15",
+    "common_name": "yellow iris",
+    "display_name": "Yellow Iris",
+    "scientific_name": "Iris pseudacorus"
+  },
+  {
+    "class_id": 15,
+    "kaggle_id": "16",
+    "common_name": "globe-flower",
+    "display_name": "Globe-Flower",
+    "scientific_name": "Trollius europaeus"
+  },
+  {
+    "class_id": 16,
+    "kaggle_id": "17",
+    "common_name": "purple coneflower",
+    "display_name": "Purple Coneflower",
+    "scientific_name": "Echinacea purpurea"
+  },
+  {
+    "class_id": 17,
+    "kaggle_id": "18",
+    "common_name": "peruvian lily",
+    "display_name": "Peruvian Lily",
+    "scientific_name": "Alstroemeria aurea"
+  },
+  {
+    "class_id": 18,
+    "kaggle_id": "19",
+    "common_name": "balloon flower",
+    "display_name": "Balloon Flower",
+    "scientific_name": "Platycodon grandiflorus"
+  },
+  {
+    "class_id": 19,
+    "kaggle_id": "20",
+    "common_name": "giant white arum lily",
+    "display_name": "Giant White Arum Lily",
+    "scientific_name": "Zantedeschia aethiopica"
+  },
+  {
+    "class_id": 20,
+    "kaggle_id": "21",
+    "common_name": "fire lily",
+    "display_name": "Fire Lily",
+    "scientific_name": "Gloriosa superba"
+  },
+  {
+    "class_id": 21,
+    "kaggle_id": "22",
+    "common_name": "pincushion flower",
+    "display_name": "Pincushion Flower",
+    "scientific_name": "Scabiosa columbaria"
+  },
+  {
+    "class_id": 22,
+    "kaggle_id": "23",
+    "common_name": "fritillary",
+    "display_name": "Fritillary",
+    "scientific_name": "Fritillaria meleagris"
+  },
+  {
+    "class_id": 23,
+    "kaggle_id": "24",
+    "common_name": "red ginger",
+    "display_name": "Red Ginger",
+    "scientific_name": "Alpinia purpurata"
+  },
+  {
+    "class_id": 24,
+    "kaggle_id": "25",
+    "common_name": "grape hyacinth",
+    "display_name": "Grape Hyacinth",
+    "scientific_name": "Muscari armeniacum"
+  },
+  {
+    "class_id": 25,
+    "kaggle_id": "26",
+    "common_name": "corn poppy",
+    "display_name": "Corn Poppy",
+    "scientific_name": "Papaver rhoeas"
+  },
+  {
+    "class_id": 26,
+    "kaggle_id": "27",
+    "common_name": "prince of wales feathers",
+    "display_name": "Prince Of Wales Feathers",
+    "scientific_name": "Amaranthus hypochondriacus"
+  },
+  {
+    "class_id": 27,
+    "kaggle_id": "28",
+    "common_name": "stemless gentian",
+    "display_name": "Stemless Gentian",
+    "scientific_name": "Gentiana acaulis"
+  },
+  {
+    "class_id": 28,
+    "kaggle_id": "29",
+    "common_name": "artichoke",
+    "display_name": "Artichoke",
+    "scientific_name": "Cynara cardunculus"
+  },
+  {
+    "class_id": 29,
+    "kaggle_id": "30",
+    "common_name": "sweet william",
+    "display_name": "Sweet William",
+    "scientific_name": "Dianthus barbatus"
+  },
+  {
+    "class_id": 30,
+    "kaggle_id": "31",
+    "common_name": "carnation",
+    "display_name": "Carnation",
+    "scientific_name": "Dianthus caryophyllus"
+  },
+  {
+    "class_id": 31,
+    "kaggle_id": "32",
+    "common_name": "garden phlox",
+    "display_name": "Garden Phlox",
+    "scientific_name": "Phlox paniculata"
+  },
+  {
+    "class_id": 32,
+    "kaggle_id": "33",
+    "common_name": "love in the mist",
+    "display_name": "Love In The Mist",
+    "scientific_name": "Nigella damascena"
+  },
+  {
+    "class_id": 33,
+    "kaggle_id": "34",
+    "common_name": "mexican aster",
+    "display_name": "Mexican Aster",
+    "scientific_name": "Cosmos bipinnatus"
+  },
+  {
+    "class_id": 34,
+    "kaggle_id": "35",
+    "common_name": "alpine sea holly",
+    "display_name": "Alpine Sea Holly",
+    "scientific_name": "Eryngium alpinum"
+  },
+  {
+    "class_id": 35,
+    "kaggle_id": "36",
+    "common_name": "ruby-lipped cattleya",
+    "display_name": "Ruby-Lipped Cattleya",
+    "scientific_name": "Cattleya labiata"
+  },
+  {
+    "class_id": 36,
+    "kaggle_id": "37",
+    "common_name": "cape flower",
+    "display_name": "Cape Flower",
+    "scientific_name": "Nerine bowdenii"
+  },
+  {
+    "class_id": 37,
+    "kaggle_id": "38",
+    "common_name": "great masterwort",
+    "display_name": "Great Masterwort",
+    "scientific_name": "Astrantia major"
+  },
+  {
+    "class_id": 38,
+    "kaggle_id": "39",
+    "common_name": "siam tulip",
+    "display_name": "Siam Tulip",
+    "scientific_name": "Curcuma alismatifolia"
+  },
+  {
+    "class_id": 39,
+    "kaggle_id": "40",
+    "common_name": "lenten rose",
+    "display_name": "Lenten Rose",
+    "scientific_name": "Helleborus orientalis"
+  },
+  {
+    "class_id": 40,
+    "kaggle_id": "41",
+    "common_name": "barberton daisy",
+    "display_name": "Barberton Daisy",
+    "scientific_name": "Gerbera jamesonii"
+  },
+  {
+    "class_id": 41,
+    "kaggle_id": "42",
+    "common_name": "daffodil",
+    "display_name": "Daffodil",
+    "scientific_name": "Narcissus pseudonarcissus"
+  },
+  {
+    "class_id": 42,
+    "kaggle_id": "43",
+    "common_name": "sword lily",
+    "display_name": "Sword Lily",
+    "scientific_name": "Gladiolus dalenii"
+  },
+  {
+    "class_id": 43,
+    "kaggle_id": "44",
+    "common_name": "poinsettia",
+    "display_name": "Poinsettia",
+    "scientific_name": "Euphorbia pulcherrima"
+  },
+  {
+    "class_id": 44,
+    "kaggle_id": "45",
+    "common_name": "bolero deep blue",
+    "display_name": "Bolero Deep Blue",
+    "scientific_name": "Eustoma grandiflorum"
+  },
+  {
+    "class_id": 45,
+    "kaggle_id": "46",
+    "common_name": "wallflower",
+    "display_name": "Wallflower",
+    "scientific_name": "Erysimum cheiri"
+  },
+  {
+    "class_id": 46,
+    "kaggle_id": "47",
+    "common_name": "marigold",
+    "display_name": "Marigold",
+    "scientific_name": "Tagetes erecta"
+  },
+  {
+    "class_id": 47,
+    "kaggle_id": "48",
+    "common_name": "buttercup",
+    "display_name": "Buttercup",
+    "scientific_name": "Ranunculus acris"
+  },
+  {
+    "class_id": 48,
+    "kaggle_id": "49",
+    "common_name": "oxeye daisy",
+    "display_name": "Oxeye Daisy",
+    "scientific_name": "Leucanthemum vulgare"
+  },
+  {
+    "class_id": 49,
+    "kaggle_id": "50",
+    "common_name": "common dandelion",
+    "display_name": "Common Dandelion",
+    "scientific_name": "Taraxacum officinale"
+  },
+  {
+    "class_id": 50,
+    "kaggle_id": "51",
+    "common_name": "petunia",
+    "display_name": "Petunia",
+    "scientific_name": "Petunia axillaris"
+  },
+  {
+    "class_id": 51,
+    "kaggle_id": "52",
+    "common_name": "wild pansy",
+    "display_name": "Wild Pansy",
+    "scientific_name": "Viola tricolor"
+  },
+  {
+    "class_id": 52,
+    "kaggle_id": "53",
+    "common_name": "primula",
+    "display_name": "Primula",
+    "scientific_name": "Primula vulgaris"
+  },
+  {
+    "class_id": 53,
+    "kaggle_id": "54",
+    "common_name": "sunflower",
+    "display_name": "Sunflower",
+    "scientific_name": "Helianthus annuus"
+  },
+  {
+    "class_id": 54,
+    "kaggle_id": "55",
+    "common_name": "pelargonium",
+    "display_name": "Pelargonium",
+    "scientific_name": "Pelargonium zonale"
+  },
+  {
+    "class_id": 55,
+    "kaggle_id": "56",
+    "common_name": "bishop of llandaff",
+    "display_name": "Bishop Of Llandaff",
+    "scientific_name": "Dahlia coccinea"
+  },
+  {
+    "class_id": 56,
+    "kaggle_id": "57",
+    "common_name": "gaura",
+    "display_name": "Gaura",
+    "scientific_name": "Oenothera lindheimeri"
+  },
+  {
+    "class_id": 57,
+    "kaggle_id": "58",
+    "common_name": "geranium",
+    "display_name": "Geranium",
+    "scientific_name": "Geranium pratense"
+  },
+  {
+    "class_id": 58,
+    "kaggle_id": "59",
+    "common_name": "orange dahlia",
+    "display_name": "Orange Dahlia",
+    "scientific_name": "Dahlia pinnata"
+  },
+  {
+    "class_id": 59,
+    "kaggle_id": "60",
+    "common_name": "pink-yellow dahlia",
+    "display_name": "Pink-Yellow Dahlia",
+    "scientific_name": "Dahlia hortensis"
+  },
+  {
+    "class_id": 60,
+    "kaggle_id": "61",
+    "common_name": "cautleya spicata",
+    "display_name": "Cautleya Spicata",
+    "scientific_name": "Cautleya spicata"
+  },
+  {
+    "class_id": 61,
+    "kaggle_id": "62",
+    "common_name": "japanese anemone",
+    "display_name": "Japanese Anemone",
+    "scientific_name": "Eriocapitella hupehensis"
+  },
+  {
+    "class_id": 62,
+    "kaggle_id": "63",
+    "common_name": "black-eyed susan",
+    "display_name": "Black-Eyed Susan",
+    "scientific_name": "Rudbeckia hirta"
+  },
+  {
+    "class_id": 63,
+    "kaggle_id": "64",
+    "common_name": "silverbush",
+    "display_name": "Silverbush",
+    "scientific_name": "Convolvulus cneorum"
+  },
+  {
+    "class_id": 64,
+    "kaggle_id": "65",
+    "common_name": "californian poppy",
+    "display_name": "Californian Poppy",
+    "scientific_name": "Eschscholzia californica"
+  },
+  {
+    "class_id": 65,
+    "kaggle_id": "66",
+    "common_name": "osteospermum",
+    "display_name": "Osteospermum",
+    "scientific_name": "Osteospermum ecklonis"
+  },
+  {
+    "class_id": 66,
+    "kaggle_id": "67",
+    "common_name": "spring crocus",
+    "display_name": "Spring Crocus",
+    "scientific_name": "Crocus vernus"
+  },
+  {
+    "class_id": 67,
+    "kaggle_id": "68",
+    "common_name": "bearded iris",
+    "display_name": "Bearded Iris",
+    "scientific_name": "Iris germanica"
+  },
+  {
+    "class_id": 68,
+    "kaggle_id": "69",
+    "common_name": "windflower",
+    "display_name": "Windflower",
+    "scientific_name": "Anemone nemorosa"
+  },
+  {
+    "class_id": 69,
+    "kaggle_id": "70",
+    "common_name": "tree poppy",
+    "display_name": "Tree Poppy",
+    "scientific_name": "Romneya coulteri"
+  },
+  {
+    "class_id": 70,
+    "kaggle_id": "71",
+    "common_name": "gazania",
+    "display_name": "Gazania",
+    "scientific_name": "Gazania rigens"
+  },
+  {
+    "class_id": 71,
+    "kaggle_id": "72",
+    "common_name": "azalea",
+    "display_name": "Azalea",
+    "scientific_name": "Rhododendron indicum"
+  },
+  {
+    "class_id": 72,
+    "kaggle_id": "73",
+    "common_name": "water lily",
+    "display_name": "Water Lily",
+    "scientific_name": "Nymphaea alba"
+  },
+  {
+    "class_id": 73,
+    "kaggle_id": "74",
+    "common_name": "rose",
+    "display_name": "Rose",
+    "scientific_name": "Rosa chinensis"
+  },
+  {
+    "class_id": 74,
+    "kaggle_id": "75",
+    "common_name": "thorn apple",
+    "display_name": "Thorn Apple",
+    "scientific_name": "Datura stramonium"
+  },
+  {
+    "class_id": 75,
+    "kaggle_id": "76",
+    "common_name": "morning glory",
+    "display_name": "Morning Glory",
+    "scientific_name": "Ipomoea purpurea"
+  },
+  {
+    "class_id": 76,
+    "kaggle_id": "77",
+    "common_name": "passion flower",
+    "display_name": "Passion Flower",
+    "scientific_name": "Passiflora caerulea"
+  },
+  {
+    "class_id": 77,
+    "kaggle_id": "78",
+    "common_name": "lotus",
+    "display_name": "Lotus",
+    "scientific_name": "Nelumbo nucifera"
+  },
+  {
+    "class_id": 78,
+    "kaggle_id": "79",
+    "common_name": "toad lily",
+    "display_name": "Toad Lily",
+    "scientific_name": "Tricyrtis hirta"
+  },
+  {
+    "class_id": 79,
+    "kaggle_id": "80",
+    "common_name": "anthurium",
+    "display_name": "Anthurium",
+    "scientific_name": "Anthurium andraeanum"
+  },
+  {
+    "class_id": 80,
+    "kaggle_id": "81",
+    "common_name": "frangipani",
+    "display_name": "Frangipani",
+    "scientific_name": "Plumeria rubra"
+  },
+  {
+    "class_id": 81,
+    "kaggle_id": "82",
+    "common_name": "clematis",
+    "display_name": "Clematis",
+    "scientific_name": "Clematis jackmanii"
+  },
+  {
+    "class_id": 82,
+    "kaggle_id": "83",
+    "common_name": "hibiscus",
+    "display_name": "Hibiscus",
+    "scientific_name": "Hibiscus rosa-sinensis"
+  },
+  {
+    "class_id": 83,
+    "kaggle_id": "84",
+    "common_name": "columbine",
+    "display_name": "Columbine",
+    "scientific_name": "Aquilegia vulgaris"
+  },
+  {
+    "class_id": 84,
+    "kaggle_id": "85",
+    "common_name": "desert-rose",
+    "display_name": "Desert-Rose",
+    "scientific_name": "Adenium obesum"
+  },
+  {
+    "class_id": 85,
+    "kaggle_id": "86",
+    "common_name": "tree mallow",
+    "display_name": "Tree Mallow",
+    "scientific_name": "Malva arborea"
+  },
+  {
+    "class_id": 86,
+    "kaggle_id": "87",
+    "common_name": "magnolia",
+    "display_name": "Magnolia",
+    "scientific_name": "Magnolia liliiflora"
+  },
+  {
+    "class_id": 87,
+    "kaggle_id": "88",
+    "common_name": "cyclamen",
+    "display_name": "Cyclamen",
+    "scientific_name": "Cyclamen persicum"
+  },
+  {
+    "class_id": 88,
+    "kaggle_id": "89",
+    "common_name": "watercress",
+    "display_name": "Watercress",
+    "scientific_name": "Nasturtium officinale"
+  },
+  {
+    "class_id": 89,
+    "kaggle_id": "90",
+    "common_name": "canna lily",
+    "display_name": "Canna Lily",
+    "scientific_name": "Canna indica"
+  },
+  {
+    "class_id": 90,
+    "kaggle_id": "91",
+    "common_name": "hippeastrum",
+    "display_name": "Hippeastrum",
+    "scientific_name": "Hippeastrum striatum"
+  },
+  {
+    "class_id": 91,
+    "kaggle_id": "92",
+    "common_name": "bee balm",
+    "display_name": "Bee Balm",
+    "scientific_name": "Monarda didyma"
+  },
+  {
+    "class_id": 92,
+    "kaggle_id": "93",
+    "common_name": "ball moss",
+    "display_name": "Ball Moss",
+    "scientific_name": "Tillandsia recurvata"
+  },
+  {
+    "class_id": 93,
+    "kaggle_id": "94",
+    "common_name": "foxglove",
+    "display_name": "Foxglove",
+    "scientific_name": "Digitalis purpurea"
+  },
+  {
+    "class_id": 94,
+    "kaggle_id": "95",
+    "common_name": "bougainvillea",
+    "display_name": "Bougainvillea",
+    "scientific_name": "Bougainvillea glabra"
+  },
+  {
+    "class_id": 95,
+    "kaggle_id": "96",
+    "common_name": "camellia",
+    "display_name": "Camellia",
+    "scientific_name": "Camellia japonica"
+  },
+  {
+    "class_id": 96,
+    "kaggle_id": "97",
+    "common_name": "mallow",
+    "display_name": "Mallow",
+    "scientific_name": "Malva sylvestris"
+  },
+  {
+    "class_id": 97,
+    "kaggle_id": "98",
+    "common_name": "mexican petunia",
+    "display_name": "Mexican Petunia",
+    "scientific_name": "Ruellia simplex"
+  },
+  {
+    "class_id": 98,
+    "kaggle_id": "99",
+    "common_name": "bromeliad",
+    "display_name": "Bromeliad",
+    "scientific_name": "Guzmania lingulata"
+  },
+  {
+    "class_id": 99,
+    "kaggle_id": "100",
+    "common_name": "blanket flower",
+    "display_name": "Blanket Flower",
+    "scientific_name": "Gaillardia pulchella"
+  },
+  {
+    "class_id": 100,
+    "kaggle_id": "101",
+    "common_name": "trumpet creeper",
+    "display_name": "Trumpet Creeper",
+    "scientific_name": "Campsis radicans"
+  },
+  {
+    "class_id": 101,
+    "kaggle_id": "102",
+    "common_name": "blackberry lily",
+    "display_name": "Blackberry Lily",
+    "scientific_name": "Iris domestica"
+  }
+]

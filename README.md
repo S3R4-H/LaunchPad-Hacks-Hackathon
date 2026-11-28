@@ -1,0 +1,85 @@
+# 🌸 FLORINA 🌸
+
+![Florina Demo](./assets/florina_demo.gif)
+
+## INSPIRATION
+
+When you walk into a local flower shop, you can ask the florist if a stem is poisonous, how to care for it, or whether it attracts bees. But when flowers are ordered online, picked up at a grocery store, or received as a gift, they almost never come with warning labels:
+- In real discussions on [r/florists](https://www.reddit.com/r/florists/comments/1ui642k/why_are_pet_toxicity_warnings_not_common_lilies/), [r/cats](https://www.reddit.com/r/cats/comments/1wpvq29/boyfriend_got_me_a_bouquet_of_roses_and_lilies/), and [r/CatAdvice](https://www.reddit.com/r/CatAdvice/comments/1om0d3v/my_bf_got_me_a_bouquet_with_lilies_this_is_what_i/), people repeatedly share stories of receiving unlabeled online or gifted bouquets and only realizing later that a flower (like lilies) could be fatal to their cat.
+- Working florists in [r/florists](https://www.reddit.com/r/florists/comments/1pqds7x/would_florists_know_what_is_pet_safe/) explain that most shops avoid labeling arrangements as "safe" because of liability, pollen cross-contamination, and differing toxicity levels, relying on customers to ask or research on their own.
+- This risk is not limited to pets. Curious children and adults also face hazards from toxic sap, skin irritation, or accidental ingestion of common ornamental blooms like *Foxglove*, *Monkshood*, and *Thorn Apple*.
+
+Right now, trying to check a flower leaves people stuck between two frustrating options:
+1. **Googling the flower**, which often returns unreliable blogs or mixes up common names (for example, searching *"Cape Flower"* on Google brings up South Africa's *King Protea* instead of *Nerine bowdenii*).
+2. **Digging through university databases** like the NC State Extension Plant Toolbox, which has trustworthy data but requires already knowing the flower's name and reading through long, dense botanical pages just to get a simple answer.
+
+## WHAT IT DOES
+
+**Florina** is a Digital Florist and Botanical Safety Guide that turns a flower photo or filter search into a clean, verified care card.
+
+### Core Features
+1. **Identify a Flower Photo:** Upload a flower photo to identify it across 102 species.
+2. **Instant Florist & Safety Card:** Displays verified records for:
+   - Safety, Toxicity & Edibility ✿ Uses, Pollinators & Season ✿ Origin & Conservation ✿ 1884 Flower Meaning
+3. **Ask the Florist (Search & Filter):** Filter all 102 flowers by safety, bees/pollinators, uses, color, bloom season, or meaning.
+4. **Botanical Directory (A-Z):** Browse the full alphabetical catalog of 102 flowers.
+
+### Intended Users
+- **Gift-Givers & Pet/Parent Households:** Check that a flower is safe for pets, children, and the home before buying or keeping a bouquet.
+- **Everyday Buyers & Gardeners:** Identify an unlabeled bouquet stem or garden bloom and check safety, vase uses, and bee attraction.
+- **Novelists, Writers & Creatives *(Optional Users)*:** Browse authentic 1884 flower meanings for creative inspiration.
+
+## HOW WE BUILT IT
+
+1. **Verified Botanical Database (`data/flowers_102_verified.json`):** Built a Python data pipeline (`scripts/build_flower_db.py`) that cross-references all 102 Oxford flower species against four external sources:
+   - **GBIF REST API** & **IUCN Red List** (`102/102` taxonomy, native regions, and conservation status)
+   - **NC State University Extension Plant Toolbox** (`90/102` toxicity, edibility, pollinators, and uses)
+   - **Project Gutenberg** (`83/102` historical meanings from Kate Greenaway's 1884 *Language of Flowers*)
+2. **Transfer Learning & Model Comparison (Kaggle T4 GPUs):** Trained on `7,169` balanced Oxford 102 images (`1,020` held out for unseen testing) with phone-camera augmentation (`RandomFlip`, `RandomRotation`, `RandomZoom`, `RandomTranslation`, `RandomContrast`, `RandomBrightness`):
+
+| Model | Input Resolution | Fine-Tuning Setup | Unseen Test Accuracy (`1,020` images) | Multi-Crop Test Accuracy |
+| :--- | :---: | :--- | :---: | :---: |
+| **MobileNetV2** | `224 × 224` | 20 Fine-Tune Epochs (`lr=2e-5`) | `87.55%` | - |
+| **MobileNetV3Large** | `224 × 224` | 35 Fine-Tune Epochs (`CosineDecay`, `label_smoothing=0.1`) | `93.04%` | - |
+| **MobileNetV3Large** *(Final)* | **`320 × 320`** | 35 Fine-Tune Epochs (`CosineDecay`, `label_smoothing=0.1`) | **`95.39%`** | **`95.78%`** |
+
+3. **Web App & Dual-Mode Inference Engine (`app.py`, `model_engine.py`, `templates/index.html`):** Built a Flask web app with a dual-mode inference engine. Because official TensorFlow pip wheels are not yet available for **Python 3.14**, `model_engine.py` uses native **TensorFlow/Keras** when installed (such as Python 3.11-3.13 or cloud servers) and automatically falls back on Python 3.14 to unpacking the `.keras` archive (`config.json` + `model.weights.h5`) and executing the full 202-layer MobileNetV3Large graph directly in **NumPy + PyTables**.
+
+## CHALLENGES WE RAN INTO
+
+1. **Class Imbalance When Merging External Datasets:** In an early experiment, we merged ~2,870 extra photos from `tf_flowers`, which only covered 4 of the 102 species (*Rose, Daisy, Dandelion, Sunflower*). That skewed predictions toward those 4 classes and dropped accuracy. Returning to the balanced 102-class Oxford dataset with full shuffling (`buffer=8000`) immediately fixed the bias.
+2. **Look-Alike Flowers & Partial/Wide-Angle Photos:** Many flowers share similar outer petals and are primarily distinguished by their center stamens or disc. While upgrading from `MobileNetV2 (224 × 224)` (`87.55%`) to `MobileNetV3Large (320 × 320)` (`95.78%`) and adding EXIF rotation + aspect-preserving center cropping significantly improved recognition, the model still struggles when an uploaded photo only shows outer petals without the flower's center or shows a distant whole bush instead of the bloom.
+3. **Cleaning Database Edge Cases:** On NC State Extension, 6 toxic species (*Sweet Pea, Fire Lily, Poinsettia, Marigold, Thorn Apple, Cyclamen*) had warnings like *"Toxic if ingested"* inside their `"Edibility"` field, while broad single-word searches in the 1884 dictionary initially matched unrelated flowers. We wrote strict filtering rules so toxic warnings never appear under Edible Uses and every 1884 meaning matches the true species.
+4. **Running Keras 3 Models on Python 3.14:** Since TensorFlow does not yet ship Python 3.14 wheels, we built a custom NumPy + PyTables forward-pass engine in `model_engine.py` supporting MobileNetV3Large's `hard_silu` activations, `5×5` depthwise convolutions, and Squeeze-and-Excite blocks.
+
+## LIMITATIONS
+
+- **Limited to 102 Species:** The classifier only knows the **102 flower species in the Oxford 102 Flower Dataset** (listed in the Botanical Directory). Uploading any flower outside those 102 species will either fall below the confidence cutoff or get matched to the closest-looking species among the 102.
+- **Not Perfect on Partial or Distant Photos:** The model works best on clear close-ups where the whole bloom (including the center stamens or disc) is visible, and can still misclassify photos that only show outer petals or distant whole bushes.
+- **Source Coverage:** While all `102/102` species have GBIF and IUCN records, `12` species are not indexed in NC State Extension toxicity records and `19` modern tropical species do not appear in the 1884 *Language of Flowers* book.
+
+## WHAT WE LEARNED
+
+- **MobileNet Architecture & Fine-Tuning:** Learned how MobileNetV2 and MobileNetV3Large work under the hood, and how two-phase transfer learning (`CosineDecay`, `label_smoothing=0.1`, and frozen `BatchNormalization` layers) improves accuracy without overfitting.
+- **Data Quality Over Raw Volume:** Learned that balanced classes, proper shuffling, and higher input resolution (`320 × 320`) matter far more than adding extra unbalanced images.
+
+## WHAT'S NEXT FOR FLORINA
+
+- **Expand Beyond 102 Species:** Train on larger botanical datasets (such as iNaturalist and Pl@ntNet) to cover common bouquet flowers not in Oxford 102.
+- **Auto-Crop Flower Detection:** Add a lightweight object-detection stage before classification so wide-angle bush or multi-flower bouquet photos automatically zoom onto individual blooms.
+- **Complete Toxicity Coverage:** Cross-reference unindexed species with other databases.
+
+## HOW TO RUN
+
+```bash
+pip install -r requirements.txt
+python3 app.py
+```
+Then open `http://127.0.0.1:5000` in your browser.
+
+## CREDITS
+
+Python ✿ TensorFlow ✿ Keras ✿ MobileNetV2 ✿ MobileNetV3 ✿ TensorFlow Datasets ✿ Flask ✿ NumPy ✿ Pillow ✿ PyTables ✿ Matplotlib ✿ Oxford 102 Flowers Dataset ✿ GBIF API ✿ IUCN Red List ✿ NC State Extension Plant Toolbox ✿ Project Gutenberg (*Language of Flowers*, 1884) ✿ Google Fonts ✿ Google Antigravity
+
+
+

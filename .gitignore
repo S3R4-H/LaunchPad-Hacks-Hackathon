@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+data/internet_test/
+data/sample_images/
+DEVPOST_WRITEUP_LOG.md
+
+# Ignore intermediate model checkpoints (keep only the final 320x320 active model)
+models/mobilenetv2_flowers102.keras
+models/mobilenetv3_flowers102.keras
+models/mobilenetv3_flowers102-2.keras
+models/training_history.json
+models/training_history_v3.json
+
+# Ignore unused scratch scripts & duplicate templates
+assets/acrostic/f_forget_me_not.jpg
+notebooks/language-and-meaning-flowers.ipynb
+scripts/extract_samples.py
+scripts/generate_102_catalog.py
+scripts/test_api.py
+scripts/test_external_sources.py
