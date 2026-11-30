@@ -59,6 +59,7 @@ Right now, trying to check a flower leaves people stuck between two frustrating 
 - **Limited to 102 Species:** The classifier only knows the **102 flower species in the Oxford 102 Flower Dataset** (listed in the Botanical Directory). Uploading any flower outside those 102 species will either fall below the confidence cutoff or get matched to the closest-looking species among the 102.
 - **Not Perfect on Partial or Distant Photos:** The model works best on clear close-ups of 1 or 2 blooms where the whole bloom (including the center stamens or disc) is visible, and can still misclassify photos that only show outer petals or distant whole bushes. Some close ups with blurry or not-so-good angles still struggle to classify correctly.
 - **Source Coverage:** While all `102/102` species have GBIF and IUCN records, `12` species are not indexed in NC State Extension toxicity records and `19` modern tropical species do not appear in the 1884 *Language of Flowers* book.
+- **Color varieties & life stages:** Some flowers look completely different across life stages or color varieties (for example, a Common Dandelion can be a bright yellow bloom or a white fluffy seed head). If the Oxford 102 training set only captured one color or stage, the model can struggle to recognize the others which is why expanding to a larger, more varied dataset is needed.
 
 ## WHAT WE LEARNED
 
