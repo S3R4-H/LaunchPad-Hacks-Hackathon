@@ -11,7 +11,7 @@ When you walk into a local flower shop, you can ask the florist if a stem is poi
 - This risk is not limited to pets. Curious children and adults also face hazards from toxic sap, skin irritation, or accidental ingestion of common ornamental blooms like *Foxglove*, *Monkshood*, and *Thorn Apple*.
 
 Right now, trying to check a flower leaves people stuck between two frustrating options:
-1. **Googling the flower**, which often returns unreliable blogs or mixes up common names (for example, searching *"Cape Flower"* on Google brings up South Africa's *King Protea* instead of *Nerine bowdenii* (formal name for cape flower)).
+1. **Googling the flower**, which often returns unreliable blogs or mixes up common names (for example, searching *"Cape Flower"* on Google brings up South Africa's *King Protea* instead of *Nerine bowdenii* (another name for cape flower)).
 2. **Digging through university databases** like the NC State Extension Plant Toolbox, which has trustworthy data but requires already knowing the flower's name and reading through long, dense botanical pages just to get a simple answer.
 
 ## WHAT IT DOES
