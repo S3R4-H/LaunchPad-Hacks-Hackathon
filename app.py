@@ -1,9 +1,7 @@
 """
-Step 2: Florina — Flask Web Application Server (app.py)
+Step 2: Flask Web Application Server (app.py)
 
-Serves the Florina web interface ("The Digital Florist & 1884 Botanical Companion"),
-exposes the MobileNetV2 classification endpoint (/api/classify), and provides the
-102-species verified botanical & floriography database (/api/flowers).
+
 """
 
 import io
