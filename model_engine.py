@@ -1,12 +1,5 @@
 """
 Step 1B: MobileNetV2 Model Inference Engine (model_engine.py)
-
-Loads our fine-tuned 'models/mobilenetv2_flowers102.keras' model and runs Top-K predictions.
-Supports Dual Execution Modes:
-  1. Native TensorFlow/Keras mode (when `tensorflow` is installed, e.g., Cloud / Python 3.11-3.12).
-  2. Pure NumPy + PyTables HDF5 Graph Engine (for local Python 3.14 environments where
-     official TensorFlow pip wheels are not yet released), executing the exact 154-layer
-     MobileNetV2 architecture and trained weights directly from `mobilenetv2_flowers102.keras`.
 """
 
 import json
