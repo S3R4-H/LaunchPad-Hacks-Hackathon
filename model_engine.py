@@ -1,5 +1,5 @@
 """
-Step 1B: Florina — MobileNetV2 Model Inference Engine (model_engine.py)
+Step 1B: MobileNetV2 Model Inference Engine (model_engine.py)
 
 Loads our fine-tuned 'models/mobilenetv2_flowers102.keras' model and runs Top-K predictions.
 Supports Dual Execution Modes:
