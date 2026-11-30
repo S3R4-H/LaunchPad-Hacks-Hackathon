@@ -144,19 +144,25 @@ class FlorinaClassifierEngine:
         return (resized / 127.5) - 1.0
 
     def preprocess_crops(self, image: Image.Image) -> list[np.ndarray]:
-        """Generates full-frame and aspect-preserving center-crop inputs for rectangular photos."""
+        """Generates 3-view Multi-Crop TTA inputs (Full + Horizontal Flip + Center Square)."""
         arr = np.asarray(image.convert("RGB"), dtype=np.float32)
         h, w, _ = arr.shape
         sz = self.img_size
-        crops = [(self.tf_bilinear_resize(arr, sz, sz) / 127.5) - 1.0]
+        full = (self.tf_bilinear_resize(arr, sz, sz) / 127.5) - 1.0
+        flip = full[:, ::-1, :]
+        crops = [full, flip]
 
-        aspect = max(h, w) / max(min(h, w), 1)
-        if aspect > 1.12:
-            side = min(h, w)
+        side = min(h, w)
+        if max(h, w) / max(side, 1) > 1.05:
             y0 = (h - side) // 2
             x0 = (w - side) // 2
             center_sq = arr[y0 : y0 + side, x0 : x0 + side]
-            crops.append((self.tf_bilinear_resize(center_sq, sz, sz) / 127.5) - 1.0)
+        else:
+            s = int(side * 0.88)
+            y0 = (h - s) // 2
+            x0 = (w - s) // 2
+            center_sq = arr[y0 : y0 + s, x0 : x0 + s]
+        crops.append((self.tf_bilinear_resize(center_sq, sz, sz) / 127.5) - 1.0)
 
         return crops
 
