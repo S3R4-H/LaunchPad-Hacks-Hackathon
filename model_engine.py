@@ -314,7 +314,11 @@ class FlorinaClassifierEngine:
         crops = self.preprocess_crops(image)
         if self.tf_model is not None:
             batch = np.stack(crops, axis=0)
-            probs = self.tf_model.predict(batch, verbose=0).mean(axis=0)
+            raw_probs = self.tf_model.predict(batch, verbose=0)
+            # Apply T=0.5 temperature calibration (p^(1/T) normalized) to match _forward_numpy
+            calibrated = np.power(np.maximum(raw_probs, 1e-12), 2.0)
+            calibrated /= np.sum(calibrated, axis=1, keepdims=True)
+            probs = calibrated.mean(axis=0)
         else:
             probs_list = [self._forward_numpy(c) for c in crops]
             probs = np.mean(probs_list, axis=0)

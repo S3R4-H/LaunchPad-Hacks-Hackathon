@@ -138,10 +138,13 @@ def serve_model_assets(filename: str):
 
 
 if __name__ == "__main__":
+    import os
+
+    port = int(os.environ.get("PORT", 5000))
     print("\n" + "=" * 64)
     print("  FLORINA - The Digital Florist & Botanical Companion")
     print(f"  Model Engine : {engine.backend_name}")
     print(f"  Database     : {len(engine.flowers_db)} Verified Oxford Flower Species")
-    print("  Local URL    : http://127.0.0.1:5000")
+    print(f"  Local URL    : http://127.0.0.1:{port}")
     print("=" * 64 + "\n")
-    app.run(host="127.0.0.1", port=5000, debug=False)
+    app.run(host="0.0.0.0", port=port, debug=False)

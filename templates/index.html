@@ -949,19 +949,26 @@
       preview.src = URL.createObjectURL(file);
       preview.style.display = "block";
 
+      document.getElementById("predictions-area").style.display = "none";
       const status = document.getElementById("inference-status");
       status.textContent = "Identifying flower...";
 
       const formData = new FormData();
       formData.append("file", file);
 
-      const res = await fetch("/api/classify", {
-        method: "POST",
-        body: formData
-      });
-      const data = await res.json();
-      status.textContent = "";
-      displayPredictions(data);
+      try {
+        const res = await fetch("/api/classify", {
+          method: "POST",
+          body: formData
+        });
+        const data = await res.json();
+        status.textContent = "";
+        displayPredictions(data);
+      } catch (err) {
+        status.textContent = "Could not process image. Please try another photo.";
+      } finally {
+        event.target.value = "";
+      }
     }
 
     function displayPredictions(data) {

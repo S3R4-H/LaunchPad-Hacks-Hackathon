@@ -1,4 +1,5 @@
 flask>=3.0.0
+gunicorn>=21.2.0
 numpy>=1.26.0
 pillow>=10.0.0
 tables>=3.9.0
