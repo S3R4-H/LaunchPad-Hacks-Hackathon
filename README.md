@@ -24,7 +24,7 @@ Right now, trying to check a flower leaves people stuck between two frustrating 
    - Safety, Toxicity & Edibility ✿ Uses, Pollinators & Season ✿ Origin & Conservation ✿ 1884 Flower Meaning
 3. **Ask the Florist (Search & Filter):** Filter all 102 flowers by safety, bees/pollinators, uses, color, bloom season, or meaning.
 4. **Botanical Directory (A-Z):** Browse the full alphabetical catalog of 102 flowers.
-5. **Read More Section:** If you want to read more about the flower.
+5. **Read More Section:** Available at the footer of each care cards if you want to read more about the flower.
 
 ### Intended Users
 - **Gift-Givers & Pet/Parent Households:** Check that a flower is safe for pets, children, and the home before buying or keeping a bouquet.
