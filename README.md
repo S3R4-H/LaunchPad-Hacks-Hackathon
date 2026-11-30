@@ -6,7 +6,7 @@
 
 When you walk into a local flower shop, you can ask the florist if a stem is poisonous, how to care for it, or whether it attracts bees. But when flowers are ordered online, picked up at a grocery store, or received as a gift, they almost never come with warning labels:
 - In real discussions on [r/florists](https://www.reddit.com/r/florists/comments/1ui642k/why_are_pet_toxicity_warnings_not_common_lilies/) and [r/whatsthisplant](https://www.reddit.com/r/whatsthisplant/comments/wgwv2o/i_smelled_the_flowers_on_this_plant_and_i_started/)
- people repeatedly share stories of receiving unlabeled online or gifted bouquets while other share stories of interacting with flowers and getting sick or experiencing certain symptoms later on.
+ people repeatedly share stories of buying unlabelled flowers while other share stories of interacting with flowers and getting sick or experiencing certain symptoms later on.
 - Working florists in [r/florists](https://www.reddit.com/r/florists/comments/1pqds7x/would_florists_know_what_is_pet_safe/) explain that most shops avoid labeling arrangements as "safe" because of liability, pollen cross-contamination, and differing toxicity levels, relying on customers to ask or research on their own.
 - This risk is not limited to pets. Curious children and adults also face hazards from toxic sap, skin irritation, or accidental ingestion of common ornamental blooms like *Foxglove*, *Monkshood*, and *Thorn Apple*.
 
