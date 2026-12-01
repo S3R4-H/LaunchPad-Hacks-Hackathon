@@ -24,7 +24,7 @@ Right now, trying to check a flower leaves people stuck between two frustrating 
    - Safety, Toxicity & Edibility ✿ Uses, Pollinators & Season ✿ Origin & Conservation ✿ 1884 Flower Meaning
 3. **Ask the Florist (Search & Filter):** Filter all 102 flowers by safety, bees/pollinators, uses, color, bloom season, or meaning.
 4. **Botanical Directory (A-Z):** Browse the full alphabetical catalog of 102 flowers.
-5. **Read More Section:** Available at the footer of each care cards if you want to read more about the flower.
+5. **Read More Section:** Available at the footer of each care card if you want to read more about the flower.
 
 ### Intended Users
 - **Gift-Givers & Pet/Parent Households:** Check that a flower is safe for pets, children, and the home before buying or keeping a bouquet.
@@ -45,7 +45,7 @@ Right now, trying to check a flower leaves people stuck between two frustrating 
 | **MobileNetV3Large** | `224 × 224` | 35 Fine-Tune Epochs (`CosineDecay`, `label_smoothing=0.1`) | `93.04%` | - |
 | **MobileNetV3Large** *(Final)* | **`320 × 320`** | 35 Fine-Tune Epochs (`CosineDecay`, `label_smoothing=0.1`) | **`95.39%`** | **`95.78%`** |
 
-3. **Web App & Dual-Mode Inference Engine (`app.py`, `model_engine.py`, `templates/index.html`):** Built a Flask web app with a dual-mode inference engine. Because official TensorFlow pip wheels are not yet available for **Python 3.14**, `model_engine.py` uses native **TensorFlow/Keras** when installed (such as Python 3.11-3.13 or cloud servers) and automatically falls back on Python 3.14 to unpacking the `.keras` archive (`config.json` + `model.weights.h5`) and executing the full 202-layer MobileNetV3Large graph directly in **NumPy + PyTables**.
+3. **Web App & Inference Engine (app.py, model_engine.py, templates/index.html)**: Built a Flask web app. Because official TensorFlow pip wheels are not yet available for **Python 3.14**, model_engine.py unpacks the trained .keras model (config.json + model.weights.h5) and runs the 202-layer MobileNetV3Large graph directly in **NumPy + PyTables**..
 
 ## CHALLENGES WE RAN INTO
 
@@ -59,7 +59,7 @@ Right now, trying to check a flower leaves people stuck between two frustrating 
 - **Limited to 102 Species:** The classifier only knows the **102 flower species in the Oxford 102 Flower Dataset** (listed in the Botanical Directory). Uploading any flower outside those 102 species will either fall below the confidence cutoff or get matched to the closest-looking species among the 102.
 - **Not Perfect on Partial or Distant Photos:** The model works best on clear close-ups of 1 or 2 blooms where the whole bloom (including the center stamens or disc) is visible, and can still misclassify photos that only show outer petals or distant whole bushes. Some close ups with blurry or not-so-good angles still struggle to classify correctly.
 - **Source Coverage:** While all `102/102` species have GBIF and IUCN records, `12` species are not indexed in NC State Extension toxicity records and `19` modern tropical species do not appear in the 1884 *Language of Flowers* book.
-- **Color varieties & life stages:** Some flowers look completely different across life stages or color varieties (for example, a Common Dandelion can be a bright yellow bloom or a white fluffy seed head). If the Oxford 102 training set only captured one color or stage, the model can struggle to recognize the others which is why expanding to a larger, more varied dataset is needed.
+- **Color Varieties & Life Stages:** Some flowers look completely different across life stages or color varieties (for example, a Common Dandelion can be a bright yellow bloom or a white fluffy seed head). If the Oxford 102 training set only captured one color or stage, the model can struggle to recognize the others which is why expanding to a larger, more varied dataset is needed.
 
 ## WHAT WE LEARNED
 
