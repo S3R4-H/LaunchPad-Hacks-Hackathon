@@ -77,7 +77,9 @@ Right now, trying to check a flower leaves people stuck between two frustrating 
 ```bash
 git clone https://github.com/S3R4-H/LaunchPad-Hacks-Hackathon.git
 cd LaunchPad-Hacks-Hackathon
-pip install -r requirements.txt
+python3 -m venv .venv
+source .venv/bin/activate   # On Windows: .venv\Scripts\activate
+pip install -r requirements.txt 
 python3 app.py
 ```
 Then open `http://127.0.0.1:5000` in your browser.
