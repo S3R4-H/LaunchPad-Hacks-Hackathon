@@ -81,7 +81,7 @@ python3 app.py
 ```
 Then open `http://127.0.0.1:5000` in your browser.
 
-## SUPPORTED 102 FLOWER SPECIES (A–Z)
+## SUPPORTED 102 FLOWER SPECIES (A-Z)
 
 <details>
 <summary>Click to view all 102 supported flower species</summary>
