@@ -76,6 +76,7 @@ Right now, trying to check a flower leaves people stuck between two frustrating 
 
 ```bash
 git clone https://github.com/S3R4-H/LaunchPad-Hacks-Hackathon.git
+cd LaunchPad-Hacks-Hackathon
 pip install -r requirements.txt
 python3 app.py
 ```
