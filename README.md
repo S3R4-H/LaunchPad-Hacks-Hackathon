@@ -1,6 +1,7 @@
 # 🌸 FLORINA 🌸
 
 https://devpost.com/software/florina
+
 ![Florina Demo](./assets/florina_demo.gif)
 
 ## INSPIRATION
