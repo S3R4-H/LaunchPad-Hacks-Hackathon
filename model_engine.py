@@ -1,5 +1,5 @@
 """
-Step 1B: MobileNetV2 Model Inference Engine (model_engine.py)
+Step 1B: MobileNetV3Large Model Inference Engine (model_engine.py)
 """
 
 import json
