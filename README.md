@@ -1,8 +1,8 @@
 # 🌸 FLORINA 🌸
 
-Hackathon Details: https://launchpad-hacks.devpost.com/?_gl=1*87znz7*_gcl_au*MTA3MTk5MjkyNy4xNzkzOTUwNDI5*_ga*MjI1Nzc1MDg0LjE3OTM5NTA0MzA.*_ga_0YHJK3Y10M*czE3OTYyOTY5MjUkbzc0JGcxJHQxNzk2Mjk4ODA1JGo2MCRsMCRoMA..
+**Hackathon Details**: https://launchpad-hacks.devpost.com/?_gl=1*87znz7*_gcl_au*MTA3MTk5MjkyNy4xNzkzOTUwNDI5*_ga*MjI1Nzc1MDg0LjE3OTM5NTA0MzA.*_ga_0YHJK3Y10M*czE3OTYyOTY5MjUkbzc0JGcxJHQxNzk2Mjk4ODA1JGo2MCRsMCRoMA..
 
-Solution: https://devpost.com/software/florina
+**Solution**: https://devpost.com/software/florina
 
 ![Florina Demo](./assets/florina_demo.gif)
 
