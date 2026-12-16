@@ -5,15 +5,6 @@
 
 ## INSPIRATION
 
-When you walk into a local flower shop, you can ask the florist if a stem is poisonous, how to care for it, or whether it attracts bees. But when flowers are ordered online, picked up at a grocery store, or received as a gift, they almost never come with warning labels:
-- In real discussions on [r/florists](https://www.reddit.com/r/florists/comments/1ui642k/why_are_pet_toxicity_warnings_not_common_lilies/) and [r/whatsthisplant](https://www.reddit.com/r/whatsthisplant/comments/wgwv2o/i_smelled_the_flowers_on_this_plant_and_i_started/)
- people repeatedly share stories of buying unlabelled flowers while other share stories of interacting with flowers and getting sick or experiencing certain symptoms later on.
-- Working florists in [r/florists](https://www.reddit.com/r/florists/comments/1pqds7x/would_florists_know_what_is_pet_safe/) explain that most shops do not label their flowers and expect customers to do their own research, since not everyone who sells flowers knows much about them.
-- Other cases involves curious children and adults who face hazards from toxic sap, skin irritation, or accidental ingestion of common ornamental blooms like *Foxglove*, *Monkshood*, and *Thorn Apple*.
-
-Right now, trying to check a flower leaves people stuck between two frustrating options:
-1. **Googling the flower**, which often returns unreliable blogs or mixes up common names (for example, searching "Cape Flower" on Google brings up South Africa's King Protea, rather than Nerine bowdenii, the actual flower also known as Cape Flower).
-2. **Digging through verified databases** like the NC State Extension Plant Toolbox, which has trustworthy data but requires already knowing the flower's name and reading through long, dense botanical pages just to get a simple answer.
 
 ## WHAT IT DOES
 
