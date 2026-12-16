@@ -1,10 +1,5 @@
 # 🌸 FLORINA 🌸
 
-## Hackathon Details
-https://launchpad-hacks.devpost.com/
-
-## Solution: 
-https://devpost.com/software/florina
 
 ![Florina Demo](./assets/florina_demo.gif)
 
