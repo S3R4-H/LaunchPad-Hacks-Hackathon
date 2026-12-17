@@ -3,7 +3,6 @@
 
 ![Florina Demo](./assets/florina_demo.gif)
 
-
 ## WHAT IT DOES
 
 **Florina** is a Digital Florist and Botanical Safety Guide that turns a flower photo or filter search into a clean, verified care card.
