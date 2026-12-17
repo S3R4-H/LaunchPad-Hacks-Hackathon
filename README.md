@@ -3,8 +3,6 @@
 
 ![Florina Demo](./assets/florina_demo.gif)
 
-## INSPIRATION
-
 
 ## WHAT IT DOES
 
@@ -35,30 +33,6 @@
 
 3. **Web App & Inference Engine (app.py, model_engine.py, templates/index.html)**: Built a Flask web app. Because official TensorFlow pip wheels are not yet available for **Python 3.14**, model_engine.py unpacks the trained .keras model (config.json + model.weights.h5) and runs the 202-layer MobileNetV3Large graph directly in **NumPy + PyTables**..
 
-## CHALLENGES WE RAN INTO
-
-1. **Class Imbalance When Merging External Datasets:** In an early experiment, we merged ~2,870 extra photos from `tf_flowers`, which only covered 4 of the 102 species (*Rose, Daisy, Dandelion, Sunflower*). That skewed predictions toward those 4 classes and dropped accuracy. Returning to the balanced 102-class Oxford dataset with full shuffling (`buffer=8000`) immediately fixed the bias.
-2. **Look-Alike Flowers & Partial/Wide-Angle Photos:** Many flowers share similar outer petals and are primarily distinguished by their center stamens or disc. While upgrading from `MobileNetV2 (224 × 224)` (`87.55%`) to `MobileNetV3Large (320 × 320)` (`95.78%`) and adding EXIF rotation + aspect-preserving center cropping significantly improved recognition, the model still struggles when an uploaded photo only shows outer petals without the flower's center or shows a distant whole bush instead of the bloom.
-3. **Cleaning Database Edge Cases:** On NC State Extension, 6 toxic species (*Sweet Pea, Fire Lily, Poinsettia, Marigold, Thorn Apple, Cyclamen*) had warnings like *"Toxic if ingested"* inside their `"Edibility"` field, while broad single-word searches in the 1884 dictionary initially matched unrelated flowers. We wrote strict filtering rules so toxic warnings never appear under Edible Uses and every 1884 meaning matches the true species.
-4. **Running Keras 3 Models on Python 3.14:** Since TensorFlow does not yet ship Python 3.14 wheels, we built a custom NumPy + PyTables forward-pass engine in `model_engine.py` supporting MobileNetV3Large's `hard_silu` activations, `5×5` depthwise convolutions, and Squeeze-and-Excite blocks.
-
-## LIMITATIONS
-
-- **Limited to 102 Species:** The classifier only knows the **102 flower species in the Oxford 102 Flower Dataset** (listed in the Botanical Directory). Uploading any flower outside those 102 species will either fall below the confidence cutoff or get matched to the closest-looking species among the 102.
-- **Not Perfect on Partial or Distant Photos:** The model works best on clear close-ups of 1 or 2 blooms where the whole bloom (including the center stamens or disc) is visible, and can still misclassify photos that only show outer petals or distant whole bushes. Some close ups with blurry or not-so-good angles still struggle to classify correctly.
-- **Source Coverage:** While all `102/102` species have GBIF and IUCN records, `12` species are not indexed in NC State Extension toxicity records and `19` modern tropical species do not appear in the 1884 *Language of Flowers* book.
-- **Color Varieties & Life Stages:** Some flowers look completely different across life stages or color varieties (for example, a Common Dandelion can be a bright yellow bloom or a white fluffy seed head). If the Oxford 102 training set only captured one color or stage, the model can struggle to recognize the others which is why expanding to a larger, more varied dataset is needed.
-
-## WHAT WE LEARNED
-
-- **MobileNet Architecture & Fine-Tuning:** Learned how MobileNetV2 and MobileNetV3Large work under the hood, and how two-phase transfer learning (`CosineDecay`, `label_smoothing=0.1`, and frozen `BatchNormalization` layers) improves accuracy without overfitting.
-- **Data Quality Over Raw Volume:** Learned that balanced classes, proper shuffling, and higher input resolution (`320 × 320`) matter far more than adding extra unbalanced images.
-
-## WHAT'S NEXT FOR FLORINA
-
-- **Expand Beyond 102 Species:** Train on larger botanical datasets (such as iNaturalist and Pl@ntNet) to cover common bouquet flowers not in Oxford 102.
-- **Auto-Crop Flower Detection:** Add a lightweight object-detection stage before classification so wide-angle bush or multi-flower bouquet photos automatically zoom onto individual blooms.
-- **Complete Toxicity Coverage:** Cross-reference unindexed species with other databases.
 
 ## HOW TO RUN
 
