@@ -18,10 +18,6 @@
 4. **Botanical Directory (A-Z):** Browse the full alphabetical catalog of 102 flowers.
 5. **Read More Section:** Available at the footer of each care card if you want to read more about the flower.
 
-### Intended Users
-- **Gift-Givers & Pet/Parent Households:** Check that a flower is safe for pets, children, and the home before buying or keeping a bouquet.
-- **Everyday Buyers & Gardeners:** Identify an unlabeled bouquet stem or garden bloom and check safety, vase uses, and bee attraction.
-- **Novelists, Writers & Creatives *(Optional Users)*:** Browse authentic 1884 flower meanings for creative inspiration.
 
 ## HOW WE BUILT IT
 
